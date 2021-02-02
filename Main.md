@@ -2,4 +2,4 @@
 
 ***
 
-![Simple particle code example](https://i.ibb.co/VSZgwXb/Advanced-Particle-System-example-1.png)
+![Simple particle code example](https://i.ibb.co/JCDNDzC/Advanced-Particle-System-example-2.png)
