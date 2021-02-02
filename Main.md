@@ -23,3 +23,22 @@ Done!
 
 ## Why advanced?
 
+### Point gravity
+
+Because, as first, we have **part_point_gravity** function!
+
+![Point gravity function](https://i.ibb.co/qg1Qcc5/image.png)
+
+![Point gravity particles](https://i.ibb.co/G3mzYd5/Point-gravity-particles-for-wiki.gif)
+
+### Delta time
+
+And, as second, we have delta time! Which give us a huge control with particles speed! At low and high FPS we have the same speed of particles.
+To turn on delta time just put **enabledelta()** function to create event after creating particle system.
+With delta enabled you should remember to setup right speed, gravity amount and life values! For example without deltatime we should setup life 60 for 1 second life for this particle with room speed 60 and with deltatime we should setup life to 1 for 1 second life regardless room speed. For burst particles with **advanced_part_emitter_burst** function without deltatime 1 for 60 particles each second with room speed 60 and with deltatime 60 to burst 60 particle within a second!
+
+![Deltatime fucntion](https://i.ibb.co/JyvKTsX/image.png)
+
+Example with 15 FPS: left particles is standart GMS2 particle system, middle is advanced particle system without deltatime and right with deltatime.
+
+![Deltatime example](https://i.ibb.co/mD3zZ9L/z-CI07t-WEi9-1.gif)
