@@ -1,7 +1,5 @@
 # Advanced Particle System wiki
 
-***
-
 ## Compare
 ![Simple particle code example](https://i.ibb.co/d4CSBnC/Advanced-Particle-System-example-1.png)
 
