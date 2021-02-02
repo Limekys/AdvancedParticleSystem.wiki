@@ -18,3 +18,8 @@ But in order for our particles to be visible, they need to be drawn on the scree
 Done!
 
 ![Simple particle example](https://i.ibb.co/nbL5zTJ/Simple-particles-for-wiki-1.gif)
+
+***
+
+## Why advanced?
+
