@@ -17,7 +17,7 @@ But in order for our particles to be visible, they need to be drawn on the scree
 
 Done!
 
-![Simple particle example](https://i.ibb.co/nbL5zTJ/Simple-particles-for-wiki-1.gif)
+![Simple particle example](https://i.ibb.co/QQD1JPN/v-V1-G786meb-1.gif)
 
 ***
 
@@ -29,7 +29,7 @@ Because, as first, we have **part_point_gravity** function!
 
 ![Point gravity function](https://i.ibb.co/qg1Qcc5/image.png)
 
-![Point gravity particles](https://i.ibb.co/G3mzYd5/Point-gravity-particles-for-wiki.gif)
+![Point gravity particles](https://i.ibb.co/TtW5DrV/n-XPf-Hhjg-SD.gif)
 
 ### Delta time
 
@@ -42,6 +42,17 @@ With delta enabled you should remember to setup right speed, gravity amount and 
 Example with 15 FPS: left particles is standart GMS2 particle system, middle is advanced particle system without deltatime and right with deltatime.
 
 ![Deltatime example](https://i.ibb.co/mD3zZ9L/z-CI07t-WEi9-1.gif)
+
+***
+
+## Fireworks!
+Code
+
+![Firework code](https://i.ibb.co/6XyWDCc/Game-Maker-Studio-Skz-Vef-EPds.png)
+
+And how it looks!
+
+![Firework](https://i.ibb.co/H4hzVxh/1zx-QERzp-Tx.gif)
 
 ***
 
