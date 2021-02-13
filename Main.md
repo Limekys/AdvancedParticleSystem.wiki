@@ -43,12 +43,20 @@ Example with 15 FPS: left particles is standart GMS2 particle system, middle is 
 
 ![Deltatime example](https://i.ibb.co/mD3zZ9L/z-CI07t-WEi9-1.gif)
 
+### Collisions
+
+_In development..._
+
 ***
 
 ## Fireworks!
 Code
 
 ![Firework code](https://i.ibb.co/6XyWDCc/Game-Maker-Studio-Skz-Vef-EPds.png)
+
+One part burst and thats all
+
+![burst functions](https://i.ibb.co/8gFYW4b/Game-Maker-Studio-WNMJU8-YYQW.png)
 
 And how it looks!
 
