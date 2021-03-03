@@ -41,7 +41,7 @@ With delta enabled you should remember to setup right speed, gravity amount and 
 
 Example with 15 FPS: left particles is standart GMS2 particle system, middle is advanced particle system without deltatime and right with deltatime.
 
-![Deltatime example](https://i.ibb.co/mD3zZ9L/z-CI07t-WEi9-1.gif)
+![Deltatime example](https://i.ibb.co/68Bs97D/z-CI07t-WEi9-1.gif)
 
 ### Collisions
 
