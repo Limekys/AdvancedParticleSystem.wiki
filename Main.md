@@ -50,13 +50,16 @@ For collisions we have _**part_step_function**_. With which we can add what you 
 For example collisions with objects:
 
 ![Code](https://i.ibb.co/cTbXXMz/Game-Maker-Studio-dl-Akxnr-OAw.png)
+
 And result is:
 
 ![Collision with objects](https://i.ibb.co/Cwnc1yD/c9g3ajc-BSe.gif)
+
 Distance to mouse:
 
 ![Code](https://i.ibb.co/1K97pFB/Game-Maker-Studio-qwyd-Z07-ZQM.png)
 ![Result](https://i.ibb.co/PzNQCJT/rf4-Ff-DALt8.gif)
+
 Or just a rain:
 
 ![Code](https://i.ibb.co/4gtLqpD/Game-Maker-Studio-GLPJnq-Nt-R5.png)
