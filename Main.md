@@ -45,7 +45,18 @@ Example with 15 FPS: left particles is standart GMS2 particle system, middle is 
 
 ### Collisions
 
-_In development..._
+For collisions we have _**part_step_function**_. Wich we can add what you want including collisions!
+
+For example collisions with objects:
+![Code](https://i.ibb.co/cTbXXMz/Game-Maker-Studio-dl-Akxnr-OAw.png)
+And result is:
+![Collision with objects](https://i.ibb.co/Cwnc1yD/c9g3ajc-BSe.gif)
+Distance to mouse:
+![Code](https://i.ibb.co/1K97pFB/Game-Maker-Studio-qwyd-Z07-ZQM.png)
+![Result](https://i.ibb.co/PzNQCJT/rf4-Ff-DALt8.gif)
+Or just a rain:
+![Code](https://i.ibb.co/4gtLqpD/Game-Maker-Studio-GLPJnq-Nt-R5.png)
+![Rain drops](https://i.ibb.co/HdkCTDb/po21-GBE3l-W.gif)
 
 ***
 
