@@ -1,6 +1,4 @@
-# Advanced Particle System wiki
-
-## Compare
+# Compare
 Game Maker particle system:
 ```js
 part_sys = part_system_create();
@@ -34,7 +32,7 @@ pt1.part_gravity(0.1, 270)
 .part_direction(0, 359, 0, 0);
 ```
 
-## Simple example
+# Simple example
 All functions looks like standart game maker particle system. We are create particle system, emitter and particle type.
 ![Simple example init](https://github.com/user-attachments/assets/2d13835b-b327-43b5-9d95-3e7124fb8cc5)
 
@@ -52,9 +50,9 @@ Done!
 
 ***
 
-## Why advanced?
+# Why advanced?
 
-### Point gravity
+## Point gravity
 
 Because, as first, we have **part_point_gravity** function!
 
@@ -99,7 +97,7 @@ with(part_type2) {
 
 ![Point gravity particles](https://i.ibb.co/TtW5DrV/n-XPf-Hhjg-SD.gif)
 
-### Delta time
+## Delta time
 
 And, as second, we have delta time! Which give us a huge control with particles speed! At low and high FPS we have the same speed of particles.
 To turn on delta time just call **enabledelta()** from advanced_part_system struct.
@@ -114,7 +112,7 @@ Example with 15 FPS: left particles is standart GMS2 particle system, middle is 
 
 ![Deltatime example](https://i.ibb.co/68Bs97D/z-CI07t-WEi9-1.gif)
 
-### Collisions
+## Collisions
 
 For collisions we have _**part_step_function**_. With which we can add what you want including collisions!
 
@@ -204,7 +202,7 @@ with(water) {
 
 ***
 
-## Fireworks!
+# Fireworks!
 
 Create event:
 
@@ -279,6 +277,6 @@ And how it looks!
 
 ***
 
-## Conclusion
+# Conclusion
 
 _**We have a very interesting particle system with functions that are not in the standard particle system, but not the most productive! I try to do my best to optimize it. If you like, you can help develop this project!**_
