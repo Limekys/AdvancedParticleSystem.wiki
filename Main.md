@@ -34,15 +34,38 @@ pt1.part_gravity(0.1, 270)
 
 # Simple example
 All functions looks like standart game maker particle system. We are create particle system, emitter and particle type.
-![Simple example init](https://github.com/user-attachments/assets/2d13835b-b327-43b5-9d95-3e7124fb8cc5)
+
+Create event:
+```js
+ps = new advanced_part_system();
+ps.particle_system_debug_mode = global.particles_debug_mode;
+pe = new advanced_part_emitter(ps, x-20, x+20, y-20, y+20, aps_shape.rectangle, aps_distr.linear);
+
+pt1 = new advanced_part_type();
+pt1
+	.part_gravity(0.1, 270)
+	.part_life(60, 120)
+	.part_size(1, 1, 0, 0)
+	.part_orientation(0, 0, 0, 0, false)
+	.part_image(s_pixel, 0, c_white, false, false, false)
+	.part_speed(0.25, 0.25, 0, 0)
+	.part_direction(0, 359, 0, 0)
+```
 
 For our particle system to work, we need to add a step function to the step event. And of course to create our particles need to run burst function almost like the standard system, all functions look identical, except that at the beginning ascribed to "advanced_".
 
-![Step and Burst function](https://github.com/user-attachments/assets/8ba6af9e-546e-46ea-bf9f-4bda6689ff86)
+Step event:
+```js
+ps.step();
+advanced_part_emitter_burst(ps, pe, pt1, 1);
+```
 
 But in order for our particles to be visible, they need to be drawn on the screen, for this you just need to run the draw function in the "draw" event.
 
-![Draw function](https://github.com/user-attachments/assets/84f9643d-bc13-42cf-8aab-bf5638979d9d)
+Draw event:
+```js
+ps.draw();
+```
 
 Done!
 
