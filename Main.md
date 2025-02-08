@@ -297,9 +297,3 @@ advanced_part_emitter_burst(ps, em, fire_part, 1);
 And how it looks!
 
 ![Firework](https://i.ibb.co/H4hzVxh/1zx-QERzp-Tx.gif)
-
-***
-
-# Conclusion
-
-_**We have a very interesting particle system with functions that are not in the standard particle system, but not the most productive! I try to do my best to optimize it. If you like, you can help develop this project!**_
